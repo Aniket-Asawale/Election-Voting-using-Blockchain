@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Background with Indian flag colors -->
+  <defs>
+    <linearGradient id="flagGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9933" /> <!-- Saffron -->
+      <stop offset="33%" stop-color="#FFFFFF" /> <!-- White -->
+      <stop offset="66%" stop-color="#138808" /> <!-- Green -->
+    </linearGradient>
+  </defs>
+  
+  <!-- Background with flag colors -->
+  <rect width="800" height="600" fill="url(#flagGradient)" />
+  
+  <!-- Ashoka Chakra -->
+  <g transform="translate(400, 150) scale(0.8)">
+    <circle cx="0" cy="0" r="50" fill="#000080" />
+    <!-- 24 spokes of the wheel -->
+    <g stroke="#FFFFFF" stroke-width="3">
+      <!-- Create 24 spokes -->
+      <line x1="0" y1="0" x2="0" y2="-50" />
+      <line x1="0" y1="0" x2="21" y2="-45" />
+      <line x1="0" y1="0" x2="38" y2="-32" />
+      <line x1="0" y1="0" x2="48" y2="-15" />
+      <line x1="0" y1="0" x2="50" y2="0" />
+      <line x1="0" y1="0" x2="48" y2="15" />
+      <line x1="0" y1="0" x2="38" y2="32" />
+      <line x1="0" y1="0" x2="21" y2="45" />
+      <line x1="0" y1="0" x2="0" y2="50" />
+      <line x1="0" y1="0" x2="-21" y2="45" />
+      <line x1="0" y1="0" x2="-38" y2="32" />
+      <line x1="0" y1="0" x2="-48" y2="15" />
+      <line x1="0" y1="0" x2="-50" y2="0" />
+      <line x1="0" y1="0" x2="-48" y2="-15" />
+      <line x1="0" y1="0" x2="-38" y2="-32" />
+      <line x1="0" y1="0" x2="-21" y2="-45" />
+      <!-- Additional spokes for 24 total -->
+      <line x1="0" y1="0" x2="10" y2="-49" />
+      <line x1="0" y1="0" x2="30" y2="-40" />
+      <line x1="0" y1="0" x2="45" y2="-25" />
+      <line x1="0" y1="0" x2="45" y2="25" />
+      <line x1="0" y1="0" x2="30" y2="40" />
+      <line x1="0" y1="0" x2="10" y2="49" />
+      <line x1="0" y1="0" x2="-10" y2="49" />
+      <line x1="0" y1="0" x2="-30" y2="40" />
+    </g>
+  </g>
+  
+  <!-- Wavy flag lines -->
+  <path d="M0,200 C200,180 400,220 800,200" stroke="#FF9933" stroke-width="20" fill="none" />
+  <path d="M0,300 C200,280 400,320 800,300" stroke="#FFFFFF" stroke-width="20" fill="none" />
+  <path d="M0,400 C200,380 400,420 800,400" stroke="#138808" stroke-width="20" fill="none" />
+  
+  <!-- Crowd silhouette -->
+  <path d="M0,600 L0,500 C20,480 40,490 60,480 C80,470 100,480 120,470 C140,460 160,470 180,460 C200,450 220,460 240,450 C260,440 280,450 300,440 C320,430 340,440 360,430 C380,420 400,430 420,420 C440,410 460,420 480,410 C500,400 520,410 540,400 C560,390 580,400 600,390 C620,380 640,390 660,380 C680,370 700,380 720,370 C740,360 760,370 780,360 C800,350 800,600 800,600 Z" fill="black" />
+  
+  <!-- Raised hands and voting symbols -->
+  <g fill="black">
+    <!-- Raised hands -->
+    <rect x="100" y="400" width="5" height="60" />
+    <rect x="200" y="380" width="5" height="80" />
+    <rect x="300" y="390" width="5" height="70" />
+    <rect x="400" y="370" width="5" height="90" />
+    <rect x="500" y="385" width="5" height="75" />
+    <rect x="600" y="375" width="5" height="85" />
+    <rect x="700" y="395" width="5" height="65" />
+    
+    <!-- Voting symbols (ballot boxes) -->
+    <rect x="97" y="390" width="10" height="10" />
+    <rect x="197" y="370" width="10" height="10" />
+    <rect x="297" y="380" width="10" height="10" />
+    <rect x="397" y="360" width="10" height="10" />
+    <rect x="497" y="375" width="10" height="10" />
+    <rect x="597" y="365" width="10" height="10" />
+    <rect x="697" y="385" width="10" height="10" />
+  </g>
+</svg>
